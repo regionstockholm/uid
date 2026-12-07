@@ -90,19 +90,36 @@
                 <td>https://uid.regionstockholm.se/cytodos/rekvisisjonid/instans1</td>
                 <td>RekvistionsID i cytodos instans 1</td>
                 <td>Aktiv</td>
-                <td><p>Denna URI identifierar identifierarnamnsrymden för rekvisitions-ID som skapas i Cytodos-instans 1. Rekvisitions-ID används för att identifiera ordinationer i Cytodos och URI används för att ange vilket system identifieraren tillhör vid överföring av strukturerad information om cytostatikabehandling.<br><br>
+                <td>Denna URI identifierar identifierarnamnsrymden för rekvisitions-ID som skapas i Cytodos-instans 1. Rekvisitions-ID används för att identifiera ordinationer i Cytodos och URI används för att ange vilket system identifieraren tillhör vid överföring av strukturerad information om cytostatikabehandling.<br><br>
 					Instans 1 avser den Cytodos-installation och databas som används av Karolinska, SÖS och Danderyd. Eftersom installationen saknar ett etablerat namn eller tekniskt ID används denna benämning för att skilja den från andra Cytodos-installationer.<br><br>
 					Rekvisitions-ID är unika inom denna gemensamma identifierarnamnsrymd, men kan förekomma även i andra Cytodos-installationer. URI används därför för att skilja identifierare från denna installation från identifierare som skapats i andra installationer.<br><br>
-					URI används i Region Stockholms integration för överföring av information om cytostatikabehandling till RCC/INCA och förekommer i följande FHIR-profiler:</p>
+					URI används i Region Stockholms integration för överföring av information om cytostatikabehandling till RCC/INCA och förekommer i följande FHIR-profiler:
 					<ul> 
 						<li>INCA Medication Request Bundle – som värde för Bundle.identifier.system.</li>   
 						<li>INCA Medication Administration Information – som värde för Basic.requestIdentifier.system.</li>    
 					</ul>
-					<p>En ny Cytodos-installation planeras genom upphandling inom Region Stockholm och är avsedd att ersätta den befintliga installationen. I samband med övergången behöver det bedömas om identifierarnamnsrymden förändras och om denna URI fortsatt ska användas eller om en ny URI behöver etableras.<br>
-					Referenser</p>
+					En ny Cytodos-installation planeras genom upphandling inom Region Stockholm och är avsedd att ersätta den befintliga installationen. I samband med övergången behöver det bedömas om identifierarnamnsrymden förändras och om denna URI fortsatt ska användas eller om en ny URI behöver etableras.<br>
+					Referenser
 					<ul> 
-						<li>RCC/INCA: INCA Medication Request Bundle – <a href="https://cancercentrum.bitbucket.io/lakemedel-fhir/versions/draft/StructureDefinition-INCAMedicationRequestBundle.html#root" target="blank">INCA Medication Request Bundle</a></li>   
-						<li>RCC/INCA: INCA Medication Administration Information – <a href="https://cancercentrum.bitbucket.io/lakemedel-fhir/versions/draft/StructureDefinition-IncaMedicationAdministrationInformation.html" target="blank">INCA Medication Administration Information</a></li>    
+						<li>RCC/INCA: <a href="https://cancercentrum.bitbucket.io/lakemedel-fhir/versions/draft/StructureDefinition-INCAMedicationRequestBundle.html#root" target="blank">INCA Medication Request Bundle</a></li>   
+						<li>RCC/INCA: <a href="https://cancercentrum.bitbucket.io/lakemedel-fhir/versions/draft/StructureDefinition-IncaMedicationAdministrationInformation.html" target="blank">INCA Medication Administration Information</a></li>    
+					</ul>
+				</td>
+                <td>2026-12-07</td>
+                <td>2026-12-07</td>
+              </tr>
+			  <tr>
+                <td>https://uid.regionstockholm.se/rvc-writer/medicationadministrationid </td>
+                <td>Konstruerat administrationsID</td>
+                <td>Aktiv</td>
+                <td>Denna URI identifierar identifierarnamnsrymden för administrations-ID som konstrueras inom Region Stockholms integration mellan Cytodos och RCC/INCA. Administrations-ID används för att identifiera en specifik administrering av cytostatikabehandling.<br><br>
+					Instans 1 avser den Cytodos-installation och databas som används av Karolinska, SÖS och Danderyd. Eftersom installationen saknar ett etablerat namn eller tekniskt ID används denna benämning för att skilja den från andra Cytodos-installationer. <br><br>
+					Administrations-ID konstrueras av Karolinska inom integrationen genom en enkel konkatenering av rekvisitions-ID och datumet för den specifika administreringen. Båda uppgifterna hämtas från Cytodos. Rekvisitions-ID skapas i Cytodos och identifierar en ordination, medan datumet anger när den aktuella administreringen äger rum. Det sammansatta administrations-ID skapas i efterhand av Karolinska, eftersom Cytodos interna identifierare för administrering inte är tillgänglig för integrationen.<br><br>
+					URI används i överföringen av information om cytostatikabehandling till RCC/INCA och anges som värde för Bundle.identifier.system i FHIR-profilen INCA Medication Administration Bundle. URI identifierar den namnrymd inom vilken administrations-ID ska tolkas och har tagits fram för den lokala integrationen. Den är inte en identifierare som ursprungligen skapas av Cytodos eller definieras av RCC/INCA.<br><br>
+					En ny Cytodos-installation planeras genom upphandling inom Region Stockholm och är avsedd att ersätta den befintliga installationen. I samband med övergången behöver det bedömas om identifierarnamnsrymden förändras och om denna URI fortsatt ska användas eller om en ny URI behöver etableras.<br><br>
+					Referenser
+					<ul> 
+						<li>RCC/INCA: <a href="https://cancercentrum.bitbucket.io/lakemedel-fhir/versions/draft/StructureDefinition-INCAMedicationAdministrationBundle.html" target="blank">INCA Medication Administration Bundle</a></li>   
 					</ul>
 				</td>
                 <td>2026-12-07</td>
