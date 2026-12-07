@@ -50,14 +50,14 @@ nav {
   text-align: start;
 }
 /* Navigering: (ul & li är listan som navigeringen består av) */
-ul {
+nav ul {
   list-style: none;
   gap: 1rem;
   display: flex;
   position: relative;
   bottom:-10px
 }
-li {
+nav li {
   font-weight: bold;
   bottom: -2px;
 }
