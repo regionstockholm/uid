@@ -90,15 +90,18 @@
                 <td>https://uid.regionstockholm.se/cytodos/rekvisisjonid/instans1</td>
                 <td>RekvistionsID i cytodos instans 1</td>
                 <td>Aktiv</td>
-                <td>Denna URI identifierar identifierarnamnsrymden för rekvisitions-ID som skapas i Cytodos-instans 1. Rekvisitions-ID används för att identifiera ordinationer i Cytodos och URI används för att ange vilket system identifieraren tillhör vid överföring av strukturerad information om cytostatikabehandling.
-Instans 1 avser den Cytodos-installation och databas som används av Karolinska, SÖS och Danderyd. Eftersom installationen saknar ett etablerat namn eller tekniskt ID används denna benämning för att skilja den från andra Cytodos-installationer. Rekvisitions-ID är unika inom denna gemensamma identifierarnamnsrymd, men kan förekomma även i andra Cytodos-installationer. URI används därför för att skilja identifierare från denna installation från identifierare som skapats i andra installationer.
-URI används i Region Stockholms integration för överföring av information om cytostatikabehandling till RCC/INCA och förekommer i följande FHIR-profiler:
-	• INCA Medication Request Bundle – som värde för Bundle.identifier.system.
-	• INCA Medication Administration Information – som värde för Basic.requestIdentifier.system.
-En ny Cytodos-installation planeras genom upphandling inom Region Stockholm och är avsedd att ersätta den befintliga installationen. I samband med övergången behöver det bedömas om identifierarnamnsrymden förändras och om denna URI fortsatt ska användas eller om en ny URI behöver etableras.
-Referenser
-	• RCC/INCA: INCA Medication Request Bundle – <a href="https://cancercentrum.bitbucket.io/lakemedel-fhir/versions/draft/StructureDefinition-INCAMedicationRequestBundle.html#root" target="blank">INCA Medication Request Bundle</a>
-RCC/INCA: INCA Medication Administration Information – <a href="https://cancercentrum.bitbucket.io/lakemedel-fhir/versions/draft/StructureDefinition-IncaMedicationAdministrationInformation.html" target="blank">INCA Medication Administration Information</a></td>
+                <td>Denna URI identifierar identifierarnamnsrymden för rekvisitions-ID som skapas i Cytodos-instans 1. Rekvisitions-ID används för att identifiera ordinationer i Cytodos och URI används för att ange vilket system identifieraren tillhör vid överföring av strukturerad information om cytostatikabehandling. Instans 1 avser den Cytodos-installation och databas som används av Karolinska, SÖS och Danderyd. Eftersom installationen saknar ett etablerat namn eller tekniskt ID används denna benämning för att skilja den från andra Cytodos-installationer. Rekvisitions-ID är unika inom denna gemensamma identifierarnamnsrymd, men kan förekomma även i andra Cytodos-installationer. URI används därför för att skilja identifierare från denna installation från identifierare som skapats i andra installationer. URI används i Region Stockholms integration för överföring av information om cytostatikabehandling till RCC/INCA och förekommer i följande FHIR-profiler:
+					<ul> 
+						<li>INCA Medication Request Bundle – som värde för Bundle.identifier.system.</li>   
+						<li>INCA Medication Administration Information – som värde för Basic.requestIdentifier.system.</li>    
+					</ul><br>
+					En ny Cytodos-installation planeras genom upphandling inom Region Stockholm och är avsedd att ersätta den befintliga installationen. I samband med övergången behöver det bedömas om identifierarnamnsrymden förändras och om denna URI fortsatt ska användas eller om en ny URI behöver etableras.<br>
+					Referenser
+					<ul> 
+						<li>RCC/INCA: INCA Medication Request Bundle – <a href="https://cancercentrum.bitbucket.io/lakemedel-fhir/versions/draft/StructureDefinition-INCAMedicationRequestBundle.html#root" target="blank">INCA Medication Request Bundle</a></li>   
+						<li>RCC/INCA: INCA Medication Administration Information – <a href="https://cancercentrum.bitbucket.io/lakemedel-fhir/versions/draft/StructureDefinition-IncaMedicationAdministrationInformation.html" target="blank">INCA Medication Administration Information</a></li>    
+					</ul>
+				</td>
                 <td>2026-12-07</td>
                 <td>2026-12-07</td>
               </tr>
